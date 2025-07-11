@@ -1,0 +1,6 @@
+button {
+  color: rebeccapurple;
+  &:hover {
+    background-color: blanchedalmond;
+  }
+}
